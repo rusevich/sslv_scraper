@@ -94,7 +94,7 @@ def main():
             records.pop(0)
 
     products_df = records_to_dataframe(records, header)
-    products_df.to_csv("data/products.csv", index=False)
+    products_df.to_csv("products.csv", index=False)
         
 
 if __name__ == "__main__":
